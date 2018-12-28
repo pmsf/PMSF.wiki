@@ -250,12 +250,12 @@ $locationStyle = 'none';
 This setting is not being used for now, IMO database purging should be done by the scanner and not the webserver.
 ## Database Config
 **IMPORTANT** Choose if you are using a Monocle or RDM database.
-* Monocle
+* Monocle / Map A Droid
 ```php
 $map = "monocle";
 $fork = "alternate";
 ```
-* RDM
+* RealDeviceMap
 ```php
 $map = "rdm";
 $fork = "default"; 
