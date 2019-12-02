@@ -2,3 +2,4 @@
 * [Getting Started](https://github.com/whitewillem/PMSF/wiki/Getting-Started)
 * [Config File](https://github.com/whitewillem/PMSF/wiki/Config-file)
 * [Nginx](https://github.com/whitewillem/PMSF/wiki/Nginx)
+* [ManualDB](https://github.com/whitewillem/PMSF/wiki/ManualDB)
