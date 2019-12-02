@@ -249,22 +249,22 @@ $locationStyle = 'none';
 ## Data Managment
 This setting is not being used for now, IMO database purging should be done by the scanner and not the webserver.
 ## Database Config
-**IMPORTANT** Choose if you are using a Monocle or RDM database.
-* Monocle / Map A Droid
+**IMPORTANT** Choose if you are using a MAD or RDM database.
+* Map A Droid
 ```php
-$map = "monocle";
-$fork = "alternate";
+$map = "rocketmap";
+$fork = "mad";
 ```
 * RealDeviceMap
 ```php
 $map = "rdm";
-$fork = "default"; 
+$fork = "beta"; 
 ```
 ### Database Connection Settings
 ```php
 $db = new Medoo([// required
     'database_type' => 'mysql',                                   // mysql/mariadb/pgsql/sybase/oracle/mssql/sqlite
-    'database_name' => 'Monocle',
+    'database_name' => 'database_name',
     'server' => '127.0.0.1',
     'username' => 'database_user',
     'password' => 'database_password',
