@@ -39,7 +39,7 @@ Make sure you AllowOverride in your apache config file, [how to check](https://s
 **Use Nginx or Apache, not both**
 ## Get Project Code
 ### Install via Git
-Navigate to your Web Host and `git clone https://github.com/whitewillem/PMSF.git`
+Navigate to your Web Host and `git clone https://github.com/pmsf/PMSF.git`
 ## Setup Config.php
 Create a config.php file in the config folder, look at example.config.php for all the settings.
 
