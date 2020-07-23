@@ -11,14 +11,14 @@
 ## Install php
 ### CentOS
 #### MySQL/MariaDB
-`yum -y install php php-mysql php-fpm`
+`yum -y install php php-mysql php-fpm php-curl`
 #### PostgreSQL
-`yum -y install php php-pgsql php-fpm`
+`yum -y install php php-pgsql php-fpm php-curl`
 ### Ubuntu
 #### MySQL/MariaDB
-`apt-get -y install php php-mysql php-fpm`
+`apt-get -y install php php-mysql php-fpm php-curl`
 #### PostgreSQL
-`apt-get -y install php php-pgsql php-fpm`
+`apt-get -y install php php-pgsql php-fpm php-curl`
 ## Php.ini
 * [How to find your php.ini file.](https://www.ostraining.com/blog/coding/phpini-file/)
 
@@ -68,6 +68,15 @@ npm install
 # The assets should automatically build (you'd see something about "grunt build")
 # If that doesn't happen, you can directly run the build process:
 npm run build
+```
+## Composer
+Install Composer
+```bash
+apt-get install composer
+```
+Install Composer dependencies
+```bash
+composer install
 ```
 ## Updating PMSF
 Because PMSF is being actively updated it is often needed to update your frontend.
