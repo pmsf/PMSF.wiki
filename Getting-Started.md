@@ -78,6 +78,15 @@ Install Composer dependencies
 ```bash
 composer install
 ```
+## UICONS cache folder
+PMSF needs a writable cache folder for icons to be displayed properly. In the root of your installation:
+```bash
+mkdir .cache
+sudo chown -R www-data:www-data .cache
+sudo chmod 744 .cache
+```
+if www-data is incorrect for your webserver, adjust accordingly.
+
 ## Updating PMSF
 Because PMSF is being actively updated it is often needed to update your frontend.
 
