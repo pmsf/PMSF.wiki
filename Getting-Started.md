@@ -6,6 +6,7 @@
 * [[Get Project Code|getting-started#get-project-code]]
 * [[Setup Config.php|getting-started#setup-configphp]]
 * [[Build Static Files|getting-started#build-static-files]]
+* [[UICONS cache folder|getting-started#uicons-cache-folder]]
 * [[Updating PMSF|getting-started#updating-pmsf]]
 * [[More Info|getting-started#more-info]]
 ## Install php
